@@ -1,0 +1,14 @@
+/* Name screen */
+#nameScreen{position:fixed;inset:0;z-index:9000;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
+.ns-c{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;max-width:340px}
+.ns-c h1{font-weight:600;font-size:26px;margin-top:6px}
+.ns-c p{font-size:15px;color:var(--text-2)}
+#nameForm{width:100%;margin-top:32px;display:flex;flex-direction:column;gap:14px}
+#nameInput{height:54px;border-radius:var(--r-md);background:var(--bg-input);border:1.5px solid var(--border);padding:0 18px;font-size:16px;transition:border-color var(--transition),box-shadow var(--transition)}
+#nameInput::placeholder{color:var(--placeholder)}
+#nameInput:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+#nameBtn{height:54px;border-radius:var(--r-full);background:var(--send-on);color:var(--send-on-ic);font-weight:600;font-size:16px;transition:opacity var(--transition),transform var(--transition)}
+#nameBtn:disabled{opacity:.4;cursor:default}
+#nameBtn:not(:disabled):active{transform:scale(.98)}
+.ns-by{position:absolute;bottom:24px;left:0;right:0;text-align:center;font-size:13px;color:var(--text-2)}
+

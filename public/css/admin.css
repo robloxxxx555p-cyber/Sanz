@@ -1,0 +1,6 @@
+body{overflow:auto}main{max-width:480px;margin:0 auto;padding:20px}h2{font-size:17px;margin:20px 0 8px}
+form{display:flex;flex-direction:column;gap:12px;margin:16px 0}label{display:flex;flex-direction:column;gap:6px}label.row{flex-direction:row}
+input:not([type=checkbox]){height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--border-soft);background:var(--bg-input)}
+button{min-height:44px;padding:0 16px;border-radius:999px;background:var(--send-on);color:var(--send-on-ic);font-weight:600}
+ul{list-style:none}li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--border)}
+[hidden]{display:none}

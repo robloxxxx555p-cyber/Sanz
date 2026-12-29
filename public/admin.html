@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Admin WromGPT</title><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/admin.css"></head>
+<body><main>
+<h1>Admin WromGPT</h1>
+<form id="login"><label>Password admin<input id="pw" type="password" required autocomplete="current-password"></label><button>Masuk</button></form>
+<p id="msg" role="status"></p>
+<section id="panel" hidden>
+<p>Permintaan hari ini (UTC): <b id="total"></b></p>
+<form id="cfg"><label class="row"><input id="enabled" type="checkbox"> AI aktif</label>
+<label>Batas per menit per pengguna<input id="perMinute" type="number" min="1" required></label>
+<label>Batas harian semua pengguna<input id="dailyLimit" type="number" min="1" required></label><button>Simpan</button></form>
+<h2>Pengguna hari ini</h2><ul id="users"></ul>
+<button id="refresh" type="button">Muat ulang</button>
+</section>
+</main><script src="js/admin.js"></script></body></html>
